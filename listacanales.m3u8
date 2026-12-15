@@ -139,6 +139,9 @@ https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8
 #EXTINF:-1 group-title="RELIGIOSO", FRECUENCIA F
 https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
 
+#EXTINF:-1 group-title="RELIGIOSO", CIELO TV
+https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
+
 #EXTINF:-1 group-title="RELIGIOSO", BENDICION CHANEL
 https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
 
