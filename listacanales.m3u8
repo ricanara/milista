@@ -318,8 +318,8 @@ http://181.78.79.131:8000/play/a0si
 #EXTINF:-1 group-title="NACIONALES", BLU RADIO
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
 
-#EXTINF:-1 group-title="NACIONALES", CANAL 1 HD
-http://181.78.79.131:8000/play/a0s2
+#EXTINF:-1 group-title="NACIONALES", CANAL 1 
+http://190.109.2.92:8000/play/a010/index.m3u8
 
 #EXTINF:-1 group-title="NACIONALES", RED+
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
